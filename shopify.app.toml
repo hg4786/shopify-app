@@ -1,0 +1,7 @@
+[access_scopes]
+scopes = "write_products,read_products,write_app_proxy"
+
+[app_proxy]
+url = "/proxy"
+prefix = "apps"
+subpath = "live"
